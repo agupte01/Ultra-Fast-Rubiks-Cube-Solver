@@ -1,21 +1,130 @@
-MIT License
+PROPRIETARY SOFTWARE LICENSE
 
-Copyright (c) 2026 agupte01
+Copyright (c) 2025–2026 Aniruddha Gupte
+Simon Fraser University — CMPT 225 Project
+All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+================================================================================
+ALGORITHM & INTELLECTUAL ATTRIBUTION
+================================================================================
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This software implements Kociemba's Two-Phase Algorithm for solving the
+Rubik's Cube. The mathematical framework, group-theoretic foundations, and
+coordinate system underlying this implementation are the original intellectual
+work of Herbert Kociemba. Full credit and attribution are given to Herbert
+Kociemba for these contributions to the field of combinatorial optimization.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Additional acknowledgements:
+
+  Herbert Kociemba
+    - Two-Phase Algorithm design and mathematical framework
+    - Group-theoretic coordinate system (twist, flip, slice, corner permutation)
+    - Symmetry reduction using the 48 symmetries of the cube
+    - Reference implementation guidance
+    - Resources: https://kociemba.org/math/twophase.htm
+                 https://kociemba.org/math/imptwophase.htm
+                 https://github.com/hkociemba/RubiksCube-TwophaseSolver
+
+  Rokicki, Davidson, Dethridge, Osterloh
+    - "God's Number is 20" — proof that all cube states are solvable in ≤20 moves
+    - Resource: https://cube20.org/src/twophase.pdf
+
+  The Rubik's Cube mathematical research community
+    - Group theory foundations, optimal solving theory, and combinatorial
+      analysis of the cube's 4.3 × 10^19 state space
+
+The Java implementation in this repository — including the architecture,
+multi-threaded search, coordinate encoding, memory compression, lazy table
+generation, and all source code — was written independently by Aniruddha Gupte
+and is the exclusive property of the author.
+
+================================================================================
+TERMS AND CONDITIONS
+================================================================================
+
+1. OWNERSHIP
+   This software and all associated source code, documentation, lookup table
+   data, binary files, and other repository contents are the exclusive property
+   of Aniruddha Gupte. No rights, title, or interest are transferred or granted
+   by making this repository publicly accessible.
+
+2. NO REPRODUCTION
+   No part of this software — including but not limited to source code,
+   compiled class files or binaries, lookup table data, pruning table data,
+   documentation, or any derivative thereof — may be reproduced, copied,
+   duplicated, stored in any retrieval system, printed, or captured in any form
+   or by any means (electronic, mechanical, digital, photocopying, recording,
+   screenshotting, or otherwise) without the prior explicit written permission
+   of Aniruddha Gupte.
+
+3. NO DISTRIBUTION
+   Redistribution of this software or any portion thereof, in original or
+   modified form, through any channel (public repositories, private sharing,
+   package registries, file hosting, email, or any other medium) is strictly
+   prohibited without explicit written consent from the author.
+
+4. NO MODIFICATION OR DERIVATIVE WORKS
+   Creating derivative works, modifications, translations, ports, adaptations,
+   or any work substantially based on this software — whether for personal,
+   academic, research, or commercial purposes — is not permitted without
+   explicit written permission from the author.
+
+5. NO COMMERCIAL USE
+   This software may not be used, directly or indirectly, in whole or in part,
+   for commercial purposes of any kind — including but not limited to
+   incorporation into products, services, tools, or workflows that generate
+   revenue — without a separate written license agreement with the author.
+
+6. NO ACADEMIC REUSE
+   This project was developed as an academic submission at Simon Fraser
+   University. Copying, submitting, re-purposing, or deriving academic work
+   from this codebase at any academic institution is strictly prohibited and
+   constitutes academic dishonesty. This applies regardless of whether the
+   submission is for the same course, a different course, or a different
+   institution.
+
+7. PERMITTED VIEWING
+   Viewing the contents of this repository for the sole purpose of evaluating
+   the author's technical skills — for example, by prospective employers,
+   recruiters, academic reviewers, or interviewers — is expressly permitted.
+   No other rights are granted by such viewing. Viewing does not constitute
+   a license to reproduce, store, or distribute any part of the contents.
+
+8. ATTRIBUTION REQUIREMENT FOR PERMITTED USES
+   Any use of this software expressly authorized in writing by the author must
+   include prominent attribution to:
+     (a) Aniruddha Gupte — as the sole author and implementer of this software
+     (b) Herbert Kociemba — as the originator of the Two-Phase Algorithm,
+         mathematical framework, and coordinate system that this software
+         implements, with reference to https://kociemba.org
+
+9. NO WARRANTY
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER
+   IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR
+   IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+10. SEVERABILITY
+    If any provision of this license is held to be unenforceable or invalid
+    under applicable law, that provision shall be modified to the minimum
+    extent necessary to make it enforceable, and the remaining provisions
+    shall continue in full force and effect.
+
+11. GOVERNING LAW
+    This license shall be governed by and construed in accordance with the
+    laws of the Province of British Columbia, Canada, without regard to
+    conflict of law principles.
+
+12. CONTACT
+    For licensing inquiries, permission requests, or questions regarding
+    permitted uses, contact the author through the GitHub profile associated
+    with this repository.
+
+================================================================================
+BY ACCESSING, CLONING, FORKING, OR OTHERWISE OBTAINING A COPY OF THIS
+REPOSITORY OR ANY OF ITS CONTENTS, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE
+TERMS, UNDERSTAND THEM, AND AGREE TO BE BOUND BY THEM.
+================================================================================
